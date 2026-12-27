@@ -8,10 +8,13 @@ These are AI-assisted demonstration projects using synthetic data, built for lea
 
 | Project | Stack | Highlights |
 | --- | --- | --- |
-| [Angular FlowBoard](https://github.com/itsfahadmughal/angular-flowboard) | Angular, TypeScript | Task workflow, filtering and editing; [persistence upgrade PR](https://github.com/itsfahadmughal/angular-flowboard/pull/2) |
+| [Angular FlowBoard](https://github.com/itsfahadmughal/angular-flowboard) | Angular, TypeScript | Task workflow, filtering, local persistence and validation |
 | [React Insight Desk](https://github.com/itsfahadmughal/react-insight-desk) | React, TypeScript, Vite | Review inbox, decision validation, audit history and local storage |
 | [Next Service Desk](https://github.com/itsfahadmughal/next-service-desk) | Next.js, TypeScript | Server-rendered queue, API handlers, validated ticket updates and HTTP tests |
 | [Vue Inventory Lens](https://github.com/itsfahadmughal/vue-inventory-lens) | Vue 3, TypeScript, Vite | Inventory CRUD, reorder alerts, filters and CSV export |
+
+| [Express Operations API](https://github.com/itsfahadmughal/express-operations-api) | Express 5, TypeScript, PostgreSQL | Real database migration, validated requests, tenant isolation, OpenAPI and integration tests |
+| [OIDC SSO Workbench](https://github.com/itsfahadmughal/oidc-sso-workbench) | Express, OpenID Connect, Keycloak | Authorization code with PKCE, session rotation, role checks and local demo tests |
 
 ## Other public work
 
