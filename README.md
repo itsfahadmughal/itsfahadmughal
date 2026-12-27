@@ -8,7 +8,7 @@ These are AI-assisted demonstration projects using synthetic data, built for lea
 
 | Project | Stack | Highlights |
 | --- | --- | --- |
-| [Angular FlowBoard](https://github.com/itsfahadmughal/angular-flowboard) | Angular, TypeScript | Task workflow, filtering, local persistence, validation and Playwright E2E |
+| [Angular FlowBoard](https://github.com/itsfahadmughal/angular-flowboard) | Angular, TypeScript | Task workflow, filtering, local persistence, validation, Playwright and Cucumber E2E |
 | [React Insight Desk](https://github.com/itsfahadmughal/react-insight-desk) | React, TypeScript, Vite | Review inbox, decision validation, audit history and local storage |
 | [Next Service Desk](https://github.com/itsfahadmughal/next-service-desk) | Next.js, TypeScript | Server-rendered queue, API handlers, validated ticket updates and HTTP tests |
 | [Vue Inventory Lens](https://github.com/itsfahadmughal/vue-inventory-lens) | Vue 3, TypeScript, Vite | Inventory CRUD, reorder alerts, filters and CSV export |
